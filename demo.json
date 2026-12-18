@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "desk-glow-basic": {
+      "planned": {"D1":"LED-WARM", "D2":"LED-WARM", "D3":null},
+      "exported": {"D1":"LED-WARM", "D2":"LED-WARM"}
+    },
+    "desk-glow-color": {
+      "planned": {"D1":"LED-WARM", "D2":"LED-AMBER", "D3":null},
+      "exported": {"D1":"LED-AMBER", "D2":"LED-WARM", "D3":"LED-SPARE"}
+    }
+  }
+}
